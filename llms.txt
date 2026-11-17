@@ -18,6 +18,7 @@
 - [Segmentación RFM: 10.000 clientes en 27 cajones](https://carlosarisco55-max.github.io/casos/segmentacion-rfm/): RFM 333 con cortes de negocio en vez de terciles; el cajón que más facturaba no era el de campeones. Herramienta en Python y Excel de ejemplo.
 - [Ciclo de vida del cliente y ciclo de repetición](https://carlosarisco55-max.github.io/casos/ciclo-vida/): estados por recencia, ciclo de repetición con percentil 75, días críticos y journey de reactivación. Herramienta en Python y Excel de ejemplo.
 - [De cinco modelos de clientes a una acción medida](https://carlosarisco55-max.github.io/casos/decision-clientes/): RFM, ciclo de vida, propensión, patrón de cesta y grupo de control en una ficha por cliente con qué, cuándo y palanca de comportamiento, más venta incremental con prueba de azar. Tres herramientas en Python con CI.
+- [Un mismo plumífero, tres compradores: plan de email para The North Face](https://carlosarisco55-max.github.io/casos/plan-email-north-face/): plan de email de 16 semanas por buyer persona (50 emails, 1,66 M de impactos, 67 piezas) convertido en plantilla para cualquier marca, con Excel de fórmulas vivas, deck generado, importación de datos reales y validación. Python con CI.
 - [Proyectos académicos](https://carlosarisco55-max.github.io/casos/academicos/): trabajos finales del máster — estrategia, SEO, Paid Media y branding.
 
 ## Proyectos de IA / automatización (GitHub)

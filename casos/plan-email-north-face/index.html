@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Un mismo plumífero, tres compradores: plan de email para The North Face — Carlos García-Arisco Vílchez</title>
+<meta name="description" content="Plan de email por buyer persona para The North Face (16 semanas, 50 emails, 1,66 M de impactos, 67 piezas) convertido en una plantilla para cualquier marca: Excel con fórmulas vivas, deck con rueda de contenidos y validación que bloquea los errores del caso real.">
+<link rel="canonical" href="https://carlosarisco55-max.github.io/casos/plan-email-north-face/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "name": "Un mismo plumífero, tres compradores: plan de email para The North Face",
+  "description": "Plan de email por buyer persona para The North Face (16 semanas, 50 emails, 1,66 M de impactos, 67 piezas) convertido en una plantilla para cualquier marca: Excel con fórmulas vivas, deck con rueda de contenidos y validación que bloquea los errores del caso real.",
+  "url": "https://carlosarisco55-max.github.io/casos/plan-email-north-face/",
+  "author": {"@type": "Person", "name": "Carlos García-Arisco Vílchez", "url": "https://carlosarisco55-max.github.io/"},
+  "isPartOf": {"@type": "WebSite", "name": "Carlos García-Arisco Vílchez — Portfolio", "url": "https://carlosarisco55-max.github.io/"}
+}
+</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%231A1A18'/%3E%3Ctext x='50' y='68' font-size='54' font-family='Arial,sans-serif' font-weight='700' fill='%23C08A2E' text-anchor='middle'%3ECA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F1EFE9; --paper-dim:#E7E4DB; --ink:#1A1A18; --ink-soft:#57544C; --line:#D8D4C8;
+    --mustard:#C08A2E; --mustard-text:#8A5F12; --sage:#3F6B5E; --terracotta:#B5533C;
+    --mono:'JetBrains Mono',ui-monospace,monospace; --display:'Space Grotesk',ui-sans-serif,sans-serif;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{margin:0; background:var(--paper); color:var(--ink); font-family:var(--display); -webkit-font-smoothing:antialiased; line-height:1.6;}
+  a{color:inherit;}
+  a:focus-visible{outline:2px solid var(--ink); outline-offset:3px;}
+  ::selection{background:var(--mustard); color:var(--paper);}
+  .wrap{max-width:820px; margin:0 auto; padding:0 24px;}
+  .back{display:inline-block; margin:32px 0 0; font-family:var(--mono); font-size:13px; text-decoration:none; border-bottom:1px solid var(--mustard-text); color:var(--mustard-text);}
+  header{padding:28px 0 36px; border-bottom:1px solid var(--line);}
+  .eyebrow{font-family:var(--mono); font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--ink-soft); margin-bottom:14px;}
+  h1{font-size:clamp(28px,4.6vw,42px); line-height:1.12; margin:0 0 18px; font-weight:700; letter-spacing:-0.01em;}
+  .lede{font-size:17px; color:var(--ink-soft); max-width:62ch; margin:0 0 22px;}
+  .meta{display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:14px 24px; font-size:14px; margin:0;}
+  .meta dt{font-family:var(--mono); font-size:11px; letter-spacing:.08em; text-transform:uppercase; color:var(--ink-soft); margin-bottom:2px;}
+  .meta dd{margin:0;}
+  .stats{display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:14px; padding:32px 0; border-bottom:1px solid var(--line);}
+  .stat{background:#fff; border:1px solid var(--line); border-radius:3px; padding:16px 18px;}
+  .stat b{display:block; font-size:24px; white-space:nowrap; line-height:1.1; font-weight:700;}
+  .stat span{font-size:13.5px; color:var(--ink-soft);}
+  section{padding:38px 0 6px;}
+  h2{font-family:var(--mono); font-size:13px; letter-spacing:.1em; text-transform:uppercase; color:var(--mustard-text); margin:0 0 14px; display:flex; gap:10px; align-items:center;}
+  h2::after{content:""; flex:1; height:1px; background:var(--line);}
+  p{margin:0 0 14px; max-width:66ch;}
+  .why{border-left:3px solid var(--mustard); background:#fff; padding:14px 18px; margin:18px 0; max-width:66ch; font-size:15px;}
+  .why b{font-family:var(--mono); font-size:11px; letter-spacing:.08em; text-transform:uppercase; color:var(--mustard-text); display:block; margin-bottom:4px;}
+  ol.findings{padding-left:0; list-style:none; counter-reset:f; margin:16px 0; max-width:66ch;}
+  ol.findings li{counter-increment:f; position:relative; padding:0 0 14px 40px;}
+  ol.findings li::before{content:counter(f); position:absolute; left:0; top:0; width:26px; height:26px; border:1px solid var(--ink); border-radius:50%; font-family:var(--mono); font-size:12px; display:grid; place-items:center;}
+  .limits{background:var(--paper-dim); border:1px solid var(--line); border-radius:3px; padding:16px 20px; margin-top:8px;}
+  .limits ul{margin:6px 0 0; padding-left:18px;}
+  .limits li{margin-bottom:6px;}
+  code{font-family:var(--mono); font-size:.9em; background:var(--paper-dim); padding:1px 5px; border-radius:2px;}
+  footer{border-top:1px solid var(--line); margin-top:44px; padding:28px 0 56px; font-family:var(--mono); font-size:12.5px; color:var(--ink-soft); display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px;}
+  table{border-collapse:collapse; width:100%; font-size:14px; margin:14px 0 18px;}
+  th,td{text-align:left; padding:8px 10px; border-bottom:1px solid var(--line); vertical-align:top;}
+  th{font-family:var(--mono); font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--ink-soft); font-weight:500;}
+  td.n{text-align:right; white-space:nowrap; font-variant-numeric:tabular-nums;}
+  tr.hl td{background:#FBF4E6;}
+  .links{display:flex; gap:18px; flex-wrap:wrap; margin:10px 0 4px;}
+  .links a{font-family:var(--mono); font-size:13px; color:var(--mustard-text); border-bottom:1px solid var(--mustard-text); text-decoration:none;}
+  figure{margin:18px 0 22px;} figure img{width:100%; height:auto; border:1px solid var(--line); border-radius:3px; display:block;} figcaption{font-size:13px; color:var(--ink-soft); margin-top:6px;}
+  @media (max-width:640px){ table{font-size:13px;} th,td{padding:6px 6px;} }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <a class="back" href="../academicos/">← Volver a proyectos académicos</a>
+
+  <header>
+    <div class="eyebrow">Caso de estudio · Email marketing · Máster INESDI</div>
+    <h1>Un mismo plumífero, tres compradores</h1>
+    <p class="lede">El mismo plumífero lo compra quien sube a una cumbre, quien sale el fin de semana y quien lo lleva por la ciudad. Con una sola newsletter, a dos de ellos se les habla mal. Diseñamos un plan de email de 16 semanas por buyer persona para The North Face y después lo convertí en una plantilla que sirve para cualquier marca.</p>
+    <dl class="meta">
+      <div><dt>Mi parte</dt><dd>Personas, plan, Excel y deck base del trabajo de grupo; la plantilla y su código, en solitario</dd></div>
+      <div><dt>Herramientas</dt><dd>Python · Excel con fórmulas · pptxgenjs · GitHub Actions · Claude Code</dd></div>
+      <div><dt>Contexto</dt><dd>Módulo 9 del Máster de FP en Marketing Digital e IA Generativa (INESDI), nov-2026</dd></div>
+    </dl>
+  </header>
+
+  <div class="stats" role="list" aria-label="Cifras clave del plan">
+    <div class="stat" role="listitem"><b>3 perfiles</b><span>separados por lo que compran, no por la edad</span></div>
+    <div class="stat" role="listitem"><b>50 emails</b><span>en 16 semanas, del 2-nov-2026 al 21-feb-2027</span></div>
+    <div class="stat" role="listitem"><b>1,66 M</b><span>impactos sobre una base supuesta de 100.000</span></div>
+    <div class="stat" role="listitem"><b>67 piezas</b><span>creatividades distintas, no envíos</span></div>
+  </div>
+
+  <section>
+    <h2>Las personas</h2>
+    <p>Los tres perfiles siguen la segmentación pública de VF Corp (Mountain Sports, Outdoor Active y Urban Exploration). Cada uno se escribió como hipótesis: lo que le frena antes que el beneficio, quién decide la compra, su titular y la condición que lo tumbaría.</p>
+    <figure><img src="img/personas.jpg" alt="Diapositiva con las tarjetas de los tres perfiles: alpinista técnico, excursionista de fin de semana y urbanita icono, con su barrera, quién decide y qué no decirle" width="1401" height="788" loading="lazy"><figcaption>El alpinista recibe una sola oferta en cuatro meses: compra a precio completo, y los descuentos le enseñan a esperarlos.</figcaption></figure>
+  </section>
+
+  <section>
+    <h2>El programa</h2>
+    <p>Un email por perfil y semana, y dos solo en los picos. La rueda enseña el plan entero de un vistazo: cada porción es una semana, cada anillo un perfil y cada color un tipo de email.</p>
+    <figure><img src="img/rueda.jpg" alt="Rueda de contenidos de 16 semanas con tres anillos, uno por perfil, coloreados por tipo de email: oferta, producto, inspiracional, contenido y fidelización" width="1401" height="788" loading="lazy"><figcaption>El rojo de las ofertas se concentra en Black Friday y rebajas. Navidad es la única semana en que los tres anillos reciben el mismo email.</figcaption></figure>
+    <figure><img src="img/numeros.jpg" alt="Diapositiva de números: 1,66 millones de impactos, entre 16,5 y 18,5 emails por persona y 67 piezas, con la tabla de impactos por perfil" width="1401" height="788" loading="lazy"></figure>
+  </section>
+
+  <section>
+    <h2>Hallazgos</h2>
+    <ol class="findings">
+      <li><strong>El perfil «sin descuentos» recibía descuentos.</strong> Lo cazó la auditoría de coherencia, no quien escribió el calendario. Ahora la plantilla no genera el plan si un perfil recibe más ofertas de las que admite su barrera, y avisa si el descuento se cuela en otro tipo de email.</li>
+      <li><strong>El Black Friday de la marca no es el del calendario.</strong> En la web de The North Face la promoción iba del 24-nov al 1-dic, con acceso anticipado para socios el 19. Por eso el email de Cyber Monday dice «acaba mañana» y no «último día».</li>
+      <li><strong>El grupo de control no es una nota al pie.</strong> Una IA sin método calculó los impactos sobre toda la base y restó el control al final. Aquí se aparta antes de segmentar: los emails programados se cuentan sin él y los triggers sí le llegan.</li>
+      <li><strong>Pieza no es envío.</strong> Un email a 10.000 personas es una pieza. Las variantes A/B y las plantillas de trigger sí suman. Con una sola definición sale un solo total.</li>
+    </ol>
+    <div class="why"><b>Lo que me llevo</b>Un plan se defiende con números que salen de un solo sitio. Si el Excel, el deck y el guion se escriben a mano por separado, acaban diciendo cosas distintas.</div>
+  </section>
+
+  <section>
+    <h2>La plantilla</h2>
+    <p>Separé el criterio de la mecánica. El criterio (personas, calendario y eventos con fuente) va en un archivo por marca. Un comando lo convierte en el Excel con fórmulas vivas, el deck de 7 diapositivas en PPTX y PDF, las vistas previas, la defensa del Excel y el guion de los ponentes.</p>
+    <table>
+      <thead><tr><th>Marca</th><th>Perfiles</th><th>Semanas</th><th>Entrega</th></tr></thead>
+      <tbody>
+        <tr class="hl"><td>The North Face (caso real)</td><td class="n">3</td><td class="n">16</td><td><a href="https://github.com/carlosarisco55-max/plan-email-marca-skill/blob/main/ejemplos/muestras/north-face/TNF-plan-email.pdf" target="_blank" rel="noopener">deck</a> · <a href="https://github.com/carlosarisco55-max/plan-email-marca-skill/blob/main/ejemplos/muestras/north-face/plan_email_TNF.xlsx" target="_blank" rel="noopener">Excel</a> · <a href="https://github.com/carlosarisco55-max/plan-email-marca-skill/blob/main/ejemplos/muestras/north-face/guion_TNF.pdf" target="_blank" rel="noopener">guion</a></td></tr>
+        <tr><td>Lumen Café (ficticia)</td><td class="n">2</td><td class="n">12</td><td><a href="https://github.com/carlosarisco55-max/plan-email-marca-skill/blob/main/ejemplos/muestras/lumen-cafe/LUMEN-plan-email.pdf" target="_blank" rel="noopener">deck</a> · <a href="https://github.com/carlosarisco55-max/plan-email-marca-skill/blob/main/ejemplos/muestras/lumen-cafe/plan_email_LUMEN.xlsx" target="_blank" rel="noopener">Excel</a></td></tr>
+        <tr><td>Rodalia Bikes (ficticia)</td><td class="n">4</td><td class="n">10</td><td><a href="https://github.com/carlosarisco55-max/plan-email-marca-skill/blob/main/ejemplos/muestras/rodalia-bikes/RODALIA-plan-email.pdf" target="_blank" rel="noopener">deck</a> · <a href="https://github.com/carlosarisco55-max/plan-email-marca-skill/blob/main/ejemplos/muestras/rodalia-bikes/plan_email_RODALIA.xlsx" target="_blank" rel="noopener">Excel</a></td></tr>
+      </tbody>
+    </table>
+    <p>Rodalia la montó un agente que solo había leído la plantilla, como prueba de que se entiende sin contexto previo. Si la marca tiene sus propios datos, un importador lee su Excel de clientes o de ventas y sustituye los supuestos. El Excel enseña el dato real junto a lo que suponíamos.</p>
+    <p>Los tests comprueban que The North Face sale exacto y que el Excel, recalculado por LibreOffice, coincide celda a celda con un segundo cálculo independiente en Python.</p>
+    <div class="links">
+      <a href="https://github.com/carlosarisco55-max/plan-email-marca-skill" target="_blank" rel="noopener">Repositorio plan-email-marca →</a>
+    </div>
+  </section>
+
+  <section>
+    <h2>Límites</h2>
+    <div class="limits">
+      <ul>
+        <li>La base de 100.000 suscriptores y el reparto entre perfiles son supuestos: no tenemos el CRM de la marca. Están marcados como tales y se sustituyen con datos reales.</li>
+        <li>Es un análisis académico con datos públicos verificados el 17-nov-2026, sin relación con la marca y sin usar su logo.</li>
+        <li>La plantilla cubre solo email. Investigar, escribir las personas y los asuntos sigue siendo trabajo de criterio: la plantilla lo valida y lo cuenta, no lo escribe.</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer>
+    <span>© 2026 Carlos García-Arisco Vílchez</span>
+    <a href="../academicos/">← Volver a proyectos académicos</a>
+  </footer>
+
+</div>
+</body>
+</html>
