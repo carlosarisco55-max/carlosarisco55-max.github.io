@@ -23,6 +23,7 @@
 
 ## Proyectos de IA / automatización (GitHub)
 
+- [Costea](https://carlosarisco55-max.github.io/costea/): prototipo de agente de IA para hostelería presentado al Microsoft Agent-a-Thon (dic 2026); lee albaranes por foto y recalcula el food cost. 8 casos de prueba escritos antes de construir.
 - [agentes-make-oliu](https://github.com/carlosarisco55-max/agentes-make-oliu): dos agentes de IA en Make con filtro fijo de seguridad; incluye un bug real de regex encontrado y corregido.
 - [rag-local-documentos](https://github.com/carlosarisco55-max/rag-local-documentos): agente RAG local sobre CV y proyectos propios, embeddings + SQLite, evaluado con 23 preguntas.
 - [lead-generation-multicanal](https://github.com/carlosarisco55-max/lead-generation-multicanal): automatización end-to-end en n8n con auditoría propia de seguridad/fiabilidad.
